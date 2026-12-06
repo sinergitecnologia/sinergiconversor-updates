@@ -6,11 +6,11 @@
 
 ### Conversão e processamento de arquivos para integração de dados no Windows
 
-[![Versão v1.0.41, Windows 10 e 11, Release estável](./assets/status-v1.0.41.svg)](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/latest)
+[![Versão v1.0.42, Windows 10 e 11, Release estável](./assets/status-v1.0.42.svg)](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/latest)
 
 ## ⬇️ [BAIXAR SINERGI CONVERSOR PARA WINDOWS](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/latest)
 
-**Versão estável atual: v1.0.41**
+**Versão estável atual: v1.0.42**
 
 </div>
 
@@ -28,7 +28,7 @@ A distribuição oficial e as atualizações do aplicativo são mantidas pela **
 
 Na página da versão, localize **Assets** e baixe:
 
-`Sinergi_Conversor_Setup_v1.0.41.exe`
+`Sinergi_Conversor_Setup_v1.0.42.exe`
 
 Depois, execute o arquivo para iniciar a instalação. Antes de atualizar uma instalação existente, recomenda-se fazer backup dos dados e configurações locais.
 
@@ -56,6 +56,42 @@ A partir da linha **v1.0.10/v1.0.11**, o atualizador utiliza uma pasta dedicada 
 
 ## Versão estável
 
+### Sinergi Conversor v1.0.42 — 06/12/2026
+
+Hotfix do atualizador, distribuído com o instalador RC1 homologado, sem recompilação.
+
+- Consulta prioritária ao [manifesto público](./version.json), com contingência pela API GitHub.
+- Tratamento de limites HTTP 403 e 429.
+- Validação de tamanho e SHA-256 antes de executar o instalador.
+- Preservação das regras contábeis da v1.0.41.
+
+A instalação e a consulta manual foram homologadas no Windows. O ciclo completo de atualização para uma versão posterior ainda depende de validação. O instalador não possui assinatura Authenticode. Clientes afetados pelo erro 403 na versão anterior podem precisar instalar esta versão manualmente.
+
+### Download oficial v1.0.42
+
+[**Baixar instalador para Windows — v1.0.42**](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/download/v1.0.42/Sinergi_Conversor_Setup_v1.0.42.exe)
+
+| Informação | Valor |
+|---|---|
+| Arquivo | `Sinergi_Conversor_Setup_v1.0.42.exe` |
+| Tamanho | **93.984.711 bytes** |
+| SHA-256 | `a69eca853839f7e1fb3aecfbe767591f6eca359894000e31c72006a0484789e8` |
+| Release oficial | [v1.0.42](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/tag/v1.0.42) |
+
+Para conferir a integridade do instalador no Windows PowerShell:
+
+```powershell
+(Get-FileHash -LiteralPath ".\Sinergi_Conversor_Setup_v1.0.42.exe" -Algorithm SHA256).Hash
+```
+
+O hash retornado deve coincidir com o valor SHA-256 apresentado acima.
+
+### Versões anteriores
+
+As versões [v1.0.40](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/tag/v1.0.40) e [v1.0.38](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/tag/v1.0.38) permanecem disponíveis no histórico de releases para consulta e contingência. A versão [v1.0.41](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/tag/v1.0.41) é a versão imediatamente anterior à v1.0.42.
+
+## Histórico contábil da v1.0.41
+
 ### Sinergi Conversor v1.0.41 — 06/12/2026
 
 Versão oficial de produção, baseada no instalador RC9 homologado e distribuída **sem recompilação**.
@@ -73,29 +109,6 @@ Versão oficial de produção, baseada no instalador RC9 homologado e distribuí
 **Homologação realizada com o relatório de novembro/2026:** 14 lojas processadas, 397 de 397 lançamentos classificados, 14 arquivos XLSX por loja e 14 arquivos TXT gerados, sem pendências de classificação. Os testes automatizados do RC9 também foram aprovados. Esses resultados referem-se ao cenário homologado, não a todos os arquivos possíveis.
 
 **Observações:** foi preservado um aviso de conciliação de R$ 0,01 entre rubricas extraídas e PDF de origem em uma loja. A importação efetiva dos TXT no MicroWork ainda depende de confirmação no ambiente do cliente. O instalador não possui assinatura digital Authenticode.
-
-### Download oficial v1.0.41
-
-[**Baixar instalador para Windows — v1.0.41**](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/download/v1.0.41/Sinergi_Conversor_Setup_v1.0.41.exe)
-
-| Informação | Valor |
-|---|---|
-| Arquivo | `Sinergi_Conversor_Setup_v1.0.41.exe` |
-| Tamanho | **93.978.881 bytes** |
-| SHA-256 | `d2032867e83e68ad1fe35eb3447a9248db618d1feeec5b9b13092d3c578bb819` |
-| Release oficial | [v1.0.41](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/tag/v1.0.41) |
-
-Para conferir a integridade do instalador no Windows PowerShell:
-
-```powershell
-(Get-FileHash -LiteralPath ".\Sinergi_Conversor_Setup_v1.0.41.exe" -Algorithm SHA256).Hash
-```
-
-O hash retornado deve coincidir com o valor SHA-256 apresentado acima.
-
-### Versões anteriores
-
-As versões [v1.0.40](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/tag/v1.0.40) e [v1.0.38](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/tag/v1.0.38) permanecem disponíveis no histórico de releases para consulta e contingência. A versão v1.0.40 é a versão imediatamente anterior à v1.0.41.
 
 ## Requisitos
 
