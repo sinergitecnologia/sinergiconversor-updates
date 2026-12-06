@@ -10,7 +10,7 @@
 
 ## ⬇️ [BAIXAR SINERGI CONVERSOR PARA WINDOWS](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/latest)
 
-**Versão estável atual: v1.0.40**
+**Versão estável atual: v1.0.41**
 
 </div>
 
@@ -56,7 +56,7 @@ A partir da linha **v1.0.10/v1.0.11**, o atualizador utiliza uma pasta dedicada 
 
 ## Versão estável
 
-### Sinergi Conversor v1.0.40
+### Sinergi Conversor v1.0.41
 
 Atualização oficial de produção, com o catálogo persistente de rubricas:
 
@@ -69,11 +69,11 @@ Atualização oficial de produção, com o catálogo persistente de rubricas:
 
 ### Integridade do instalador v1.0.40
 
-`Sinergi_Conversor_Setup_v1.0.40.exe`
+`Sinergi_Conversor_Setup_v1.0.41.exe`
 
 `SHA-256: DCD7441CADA9513A2BBDB9CBFAC680D97BC99028B0950615A99B1F61F1F7C05B`
 
-[Baixar instalador v1.0.40](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/download/v1.0.40/Sinergi_Conversor_Setup_v1.0.40.exe)
+[Baixar instalador v1.0.40](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/download/v1.0.41/Sinergi_Conversor_Setup_v1.0.41.exe)
 
 ### Versão anterior — v1.0.38
 
@@ -117,5 +117,6 @@ Em caso de dúvidas sobre instalação, atualização ou utilização do aplicat
 [Última versão](https://github.com/sinergitecnologia/sinergiconversor-updates/releases/latest) • [Histórico de versões](https://github.com/sinergitecnologia/sinergiconversor-updates/releases)
 
 </div>
+
 
 
