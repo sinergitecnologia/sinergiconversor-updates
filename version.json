@@ -1,0 +1,14 @@
+{
+  "tag_name": "v1.0.41",
+  "draft": false,
+  "prerelease": false,
+  "body": "Atualizacao oficial v1.0.41. Folha unificada, abas ocultas DE/PARA, duplicidades equivalentes e melhorias no catalogo PRO. Instalador RC9 homologado. Sem assinatura Authenticode. Conferir aviso de conciliacao quando apresentado.",
+  "assets": [
+    {
+      "name": "Sinergi_Conversor_Setup_v1.0.41.exe",
+      "size": 93978881,
+      "digest": "sha256:d2032867e83e68ad1fe35eb3447a9248db618d1feeec5b9b13092d3c578bb819",
+      "browser_download_url": "https://github.com/sinergitecnologia/sinergiconversor-updates/releases/download/v1.0.41/Sinergi_Conversor_Setup_v1.0.41.exe"
+    }
+  ]
+}
